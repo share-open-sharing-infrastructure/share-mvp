@@ -64,7 +64,7 @@
 		"@mistralai/mistralai": "^2.2.0",
 		"debounce": "^3.0.0",
 		"dotenv": "^17.2.3",
-		"papaparse": "^5.5.3",
+		"papaparse": "^5.7.1",
 		"pocketbase": "^0.26.2",
 		"web-push": "^3.6.7"
 	}
